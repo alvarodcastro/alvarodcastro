@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <rect width="1200" height="260" rx="14" fill="#F3F1EB"/>
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="14" fill="none" stroke="#D8D6CF"/>
+  <g stroke="#1E3A8A" stroke-opacity="0.18" stroke-width="1.5" fill="none">
+    <path d="M820 70 H900 V130 H980 V90 H1080"/>
+    <path d="M840 190 H930 V150 H1020 V200 H1110"/>
+    <path d="M900 130 V150"/><path d="M1020 90 V150"/>
+  </g>
+  <g fill="#1E3A8A" fill-opacity="0.35">
+    <circle cx="820" cy="70" r="5"/><circle cx="1080" cy="90" r="5"/>
+    <circle cx="840" cy="190" r="5"/><circle cx="1110" cy="200" r="5"/>
+  </g>
+  <circle cx="1020" cy="150" r="9" fill="#DF5B38"/>
+  <circle cx="1020" cy="150" r="18" fill="none" stroke="#DF5B38" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="64" y="64" width="40" height="4" rx="2" fill="#DF5B38"/>
+  <text x="64" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="58" fill="#172033">Alvaro de Castro</text>
+  <text x="66" y="176" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#1E3A8A" font-weight="600">MSCA Doctoral Fellow · PhD student, Università di Padova</text>
+  <text x="66" y="210" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5B6170">Security of cyber-physical &amp; vehicular systems</text>
+</svg>
